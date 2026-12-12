@@ -3,8 +3,8 @@
     "Id": "47b92e1d-fe3a-455f-a70f-c231a3e4c43e",
     "Name": "Obsidian",
     "Author": "qianlifeng",
-    "Version": "0.0.6",
-    "MinWoxVersion": "2.0.0",
+    "Version": "1.0.0",
+    "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "Wox plugin to manage obsidian vault notes",
     "IconUrl": "https://raw.githubusercontent.com/qianlifeng/Wox.Plugin.Obsidian/main/images/app.png",
@@ -19,7 +19,7 @@
       "Linux"
     ],
     "DateCreated": "2023-08-29 00:00:00",
-    "DateUpdated": "2026-09-01 14:00:38",
+    "DateUpdated": "2026-12-09 10:07:23",
     "StarCount": 5,
     "DownloadCount": 2238
   },
@@ -27,8 +27,8 @@
     "Id": "bf145a9f-4976-4486-a671-d44eb64c7cd0",
     "Name": "Sum Selection Numbers",
     "Author": "Wox-launcher",
-    "Version": "0.0.2",
-    "MinWoxVersion": "2.0.0",
+    "Version": "1.0.0",
+    "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "Sum Selection Numbers",
     "IconUrl": "https://raw.githubusercontent.com/Wox-launcher/Wox.Plugin.Selection.Sum/main/images/app.png",
@@ -43,7 +43,7 @@
       "Linux"
     ],
     "DateCreated": "2024-02-03 15:49:00",
-    "DateUpdated": "2024-03-02 01:53:37",
+    "DateUpdated": "2026-12-09 13:24:20",
     "StarCount": 1,
     "DownloadCount": 1426
   },
@@ -51,8 +51,8 @@
     "Id": "09ea2847-929c-440a-aa2c-9b74bcaae69f",
     "Name": "DeepL translator",
     "Author": "Wox-launcher",
-    "Version": "0.1.0",
-    "MinWoxVersion": "2.0.0",
+    "Version": "1.0.0",
+    "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "DeepL translation plugin for Wox",
     "IconUrl": "https://raw.githubusercontent.com/Wox-launcher/Wox.Plugin.DeepL/main/images/app.png",
@@ -67,7 +67,7 @@
       "Linux"
     ],
     "DateCreated": "2024-02-23 19:09:00",
-    "DateUpdated": "2026-03-15 14:17:07",
+    "DateUpdated": "2026-12-09 13:23:40",
     "StarCount": 1,
     "DownloadCount": 2659
   },
@@ -119,8 +119,8 @@
     "Id": "b5f1cd20-c38f-4c5f-8450-fdd066928e98",
     "Name": "Moodist",
     "Author": "qianlifeng",
-    "Version": "0.0.1",
-    "MinWoxVersion": "2.0.0",
+    "Version": "1.0.0",
+    "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "Ambient sounds for focus and calm. Inspired by https://github.com/remvze/moodist",
     "IconUrl": "https://raw.githubusercontent.com/qianlifeng/Wox.Plugin.Moodist/main/images/app.png",
@@ -135,7 +135,7 @@
       "Linux"
     ],
     "DateCreated": "2024-06-06 23:51:00",
-    "DateUpdated": "2024-06-06 15:46:47",
+    "DateUpdated": "2026-12-09 10:08:47",
     "StarCount": 0,
     "DownloadCount": 1470
   },
@@ -143,8 +143,8 @@
     "Id": "aeb94d3d-9c39-4917-9cd0-a4cde95433a2",
     "Name": "Spotify",
     "Author": "Wox-launcher",
-    "Version": "0.0.3",
-    "MinWoxVersion": "2.0.3",
+    "Version": "1.0.0",
+    "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "Spotify integration",
     "IconUrl": "https://raw.githubusercontent.com/Wox-launcher/Wox.Plugin.Spotify/main/images/app.png",
@@ -159,7 +159,7 @@
       "Linux"
     ],
     "DateCreated": "2024-07-05 15:00:00",
-    "DateUpdated": "2026-09-06 02:13:29",
+    "DateUpdated": "2026-12-09 13:24:59",
     "StarCount": 4,
     "DownloadCount": 1932
   },
@@ -167,8 +167,8 @@
     "Id": "9575a1fc-d81b-4947-bcce-bd075f118f3e",
     "Name": "RSS Reader",
     "Author": "qianlifeng",
-    "Version": "0.0.4",
-    "MinWoxVersion": "2.0.0",
+    "Version": "1.0.0",
+    "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "Read RSS feeds",
     "IconUrl": "https://raw.githubusercontent.com/qianlifeng/Wox.Plugin.RSSReader/main/images/app.png",
@@ -183,7 +183,7 @@
       "Linux"
     ],
     "DateCreated": "2024-08-07 14:00:00",
-    "DateUpdated": "2026-08-24 13:37:04",
+    "DateUpdated": "2026-12-09 10:07:09",
     "StarCount": 1,
     "DownloadCount": 1442
   },
@@ -261,8 +261,8 @@
     "Id": "36fa2371-144c-4f53-98bb-874f77b21849",
     "Name": "Mole",
     "Author": "qianlifeng",
-    "Version": "1.0.0",
-    "MinWoxVersion": "2.5.0",
+    "Version": "1.0.1",
+    "MinWoxVersion": "2.5.2",
     "Runtime": "python",
     "Description": "Dig deep like a mole to optimize you Mac",
     "IconUrl": "https://raw.githubusercontent.com/qianlifeng/Wox.Plugin.Mole/main/image/app.png",
@@ -275,7 +275,7 @@
       "Darwin"
     ],
     "DateCreated": "2025-11-26 22:15:00",
-    "DateUpdated": "2026-11-07 09:09:45",
+    "DateUpdated": "2026-12-09 10:09:42",
     "StarCount": 1,
     "DownloadCount": 754
   },
@@ -361,8 +361,8 @@
     "Id": "c6f8712d-18a5-46f2-92e1-603964f4dd00",
     "Name": "Strava",
     "Author": "Wox-launcher",
-    "Version": "0.0.1",
-    "MinWoxVersion": "2.0.0",
+    "Version": "1.0.0",
+    "MinWoxVersion": "2.5.2",
     "Runtime": "python",
     "Description": "i18n:plugin_description",
     "IconUrl": "https://raw.githubusercontent.com/qianlifeng/Wox.Plugin.Strava/refs/heads/main/image/app.png",
@@ -377,7 +377,7 @@
       "linux"
     ],
     "DateCreated": "2025-12-26 14:47:00",
-    "DateUpdated": "2025-12-26 06:54:49",
+    "DateUpdated": "2026-12-09 13:24:40",
     "I18n": {
       "en_US": {
         "plugin_description": "A plugin to interact with Strava workouts"
@@ -393,8 +393,8 @@
     "Id": "cb491ba6-e73f-4434-922e-738a55f87558",
     "Name": "i18n:plugin_name",
     "Author": "Wox-launcher",
-    "Version": "0.0.4",
-    "MinWoxVersion": "2.0.0",
+    "Version": "0.0.5",
+    "MinWoxVersion": "2.5.2",
     "Runtime": "python",
     "Description": "i18n:plugin_description",
     "IconUrl": "https://raw.githubusercontent.com/Wox-Launcher/Wox.Plugin.KillProcess/refs/heads/main/image/app.png",
@@ -409,7 +409,7 @@
       "linux"
     ],
     "DateCreated": "2025-12-27 19:55:00",
-    "DateUpdated": "2026-09-16 04:57:30",
+    "DateUpdated": "2026-12-09 10:09:27",
     "I18n": {
       "en_US": {
         "plugin_name": "Kill Process",
@@ -427,8 +427,8 @@
     "Id": "407fdbba-bdab-4bc1-aa09-b46e811155a6",
     "Name": "LocalSend",
     "Author": "qianlifeng",
-    "Version": "0.1.0",
-    "MinWoxVersion": "2.5.0",
+    "Version": "0.1.6",
+    "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "i18n:plugin_description",
     "IconUrl": "https://raw.githubusercontent.com/qianlifeng/Wox.Plugin.LocalSend/refs/heads/main/images/app.png",
@@ -443,7 +443,7 @@
       "linux"
     ],
     "DateCreated": "2026-01-02 22:40:00",
-    "DateUpdated": "2026-11-01 12:14:04",
+    "DateUpdated": "2026-12-09 10:08:59",
     "I18n": {
       "en_US": {
         "plugin_description": "Share files via LocalSend protocol"
@@ -459,8 +459,8 @@
     "Id": "66c21ce1-f296-49dd-b75b-f05e76743c93",
     "Name": "Memos",
     "Author": "qianlifeng",
-    "Version": "0.0.1",
-    "MinWoxVersion": "2.0.0",
+    "Version": "1.0.0",
+    "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "i18n:plugin_description",
     "IconUrl": "https://raw.githubusercontent.com/qianlifeng/Wox.Plugin.Memos/refs/heads/main/images/app.png",
@@ -475,7 +475,7 @@
       "linux"
     ],
     "DateCreated": "2026-01-05 15:40:00",
-    "DateUpdated": "2026-01-05 07:46:28",
+    "DateUpdated": "2026-12-09 13:24:48",
     "I18n": {
       "en_US": {
         "plugin_description": "Memos - View list, search, and create memos"
@@ -550,8 +550,8 @@
     "Id": "8f8d2954-4ef6-4b0f-ba53-a816fe095acc",
     "Name": "Iconify",
     "Author": "Wox-launcher",
-    "Version": "0.1.1",
-    "MinWoxVersion": "2.4.5",
+    "Version": "1.0.0",
+    "MinWoxVersion": "2.5.2",
     "Runtime": "python",
     "Description": "i18n:plugin_description",
     "IconUrl": "https://raw.githubusercontent.com/Wox-launcher/Wox.Plugin.Iconify/master/image/app.png",
@@ -566,7 +566,7 @@
       "Linux"
     ],
     "DateCreated": "2026-03-08 15:56:00",
-    "DateUpdated": "2026-09-30 04:54:34",
+    "DateUpdated": "2026-12-09 10:09:16",
     "I18n": {
       "en_US": {
         "plugin_description": "Search Iconify icons - Home of open source icon sets"
@@ -582,8 +582,8 @@
     "Id": "2f326a0c-cd9f-4ddf-9b45-f8abf082283f",
     "Name": "i18n:plugin_name",
     "Author": "Wox-launcher",
-    "Version": "0.6.1",
-    "MinWoxVersion": "2.4.4",
+    "Version": "0.8.1",
+    "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "i18n:plugin_desc",
     "IconUrl": "https://raw.githubusercontent.com/Wox-launcher/Wox.Plugin.AIQuota/master/images/app.svg",
@@ -598,7 +598,7 @@
       "Linux"
     ],
     "DateCreated": "2026-03-08 15:56:00",
-    "DateUpdated": "2026-09-19 00:40:32",
+    "DateUpdated": "2026-12-09 10:11:24",
     "I18n": {
       "en_US": {
         "plugin_name": "AI Quota",
@@ -616,8 +616,8 @@
     "Id": "a1b2c3d4-e5f6-7a8b-9c0d-1e2f3a4b5c6d",
     "Name": "i18n:plugin_name",
     "Author": "qianlifeng",
-    "Version": "0.0.5",
-    "MinWoxVersion": "2.0.0",
+    "Version": "1.0.0",
+    "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "i18n:plugin_description",
     "IconUrl": "https://raw.githubusercontent.com/Wox-launcher/Wox.Plugin.Projects/main/images/app.svg",
@@ -632,7 +632,7 @@
       "Linux"
     ],
     "DateCreated": "2026-03-17 21:20:46",
-    "DateUpdated": "2026-06-18 07:37:56",
+    "DateUpdated": "2026-12-09 13:23:59",
     "I18n": {
       "en_US": {
         "plugin_name": "Git Projects",
@@ -650,8 +650,8 @@
     "Id": "6dd42f91-009d-4d14-909c-97f25454eea7",
     "Name": "i18n:plugin_name",
     "Author": "qianlifeng",
-    "Version": "0.1.0",
-    "MinWoxVersion": "2.0.0",
+    "Version": "0.1.2",
+    "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "i18n:plugin_description",
     "IconUrl": "https://raw.githubusercontent.com/qianlifeng/Wox.Plugin.Awake/main/images/app.svg",
@@ -666,7 +666,7 @@
       "Linux"
     ],
     "DateCreated": "2026-03-18 11:14:02",
-    "DateUpdated": "2026-10-31 14:20:18",
+    "DateUpdated": "2026-12-09 10:11:05",
     "I18n": {
       "en_US": {
         "plugin_name": "Awake",
@@ -730,8 +730,8 @@
     "Id": "6987b7b1-89da-41ef-bab3-d1ba2e3daba0",
     "Name": "Everything",
     "Author": "qianlifeng",
-    "Version": "0.1.4",
-    "MinWoxVersion": "2.4.9",
+    "Version": "0.1.5",
+    "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "Search files with Everything on Windows",
     "IconUrl": "https://raw.githubusercontent.com/qianlifeng/Wox.Plugin.Everything/main/images/app.png",
@@ -744,7 +744,7 @@
       "Windows"
     ],
     "DateCreated": "2026-04-22 20:40:30",
-    "DateUpdated": "2026-11-04 03:16:51",
+    "DateUpdated": "2026-12-09 10:11:32",
     "StarCount": 1,
     "DownloadCount": 5841
   },
@@ -752,8 +752,8 @@
     "Id": "0057ebd4-1a85-4653-8bfa-d51557c0c7a1",
     "Name": "i18n:plugin_name",
     "Author": "qianlifeng",
-    "Version": "0.0.2",
-    "MinWoxVersion": "2.4.5",
+    "Version": "0.0.3",
+    "MinWoxVersion": "2.5.2",
     "Runtime": "python",
     "Description": "i18n:plugin_description",
     "IconUrl": "https://raw.githubusercontent.com/qianlifeng/Wox.Plugin.Unsplash/main/images/app.png",
@@ -768,7 +768,7 @@
       "Linux"
     ],
     "DateCreated": "2026-04-26 15:15:06",
-    "DateUpdated": "2026-09-30 07:18:46",
+    "DateUpdated": "2026-12-09 10:09:50",
     "I18n": {
       "en_US": {
         "plugin_name": "Unsplash",
@@ -858,8 +858,8 @@
     "Id": "ea521bb8-4414-44be-bf42-4b2851ae32ad",
     "Name": "i18n:plugin_name",
     "Author": "qianlifeng",
-    "Version": "0.1.0",
-    "MinWoxVersion": "2.0.4",
+    "Version": "0.1.1",
+    "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "i18n:plugin_description",
     "IconUrl": "https://raw.githubusercontent.com/qianlifeng/Wox.Plugin.Rimage/main/images/app.svg",
@@ -874,7 +874,7 @@
       "Linux"
     ],
     "DateCreated": "2026-05-06 19:48:30",
-    "DateUpdated": "2026-11-04 01:22:32",
+    "DateUpdated": "2026-12-09 10:09:51",
     "I18n": {
       "en_US": {
         "plugin_name": "RImage",
@@ -925,8 +925,8 @@
     "Id": "2662238b-f605-4f99-a90e-e08e1dec2772",
     "Name": "i18n:plugin_name",
     "Author": "Wox-Launcher",
-    "Version": "0.0.1",
-    "MinWoxVersion": "2.1.0",
+    "Version": "1.0.0",
+    "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "i18n:plugin_description",
     "IconUrl": "https://raw.githubusercontent.com/Wox-launcher/Wox.Plugin.WorldCup/main/images/app.svg",
@@ -941,7 +941,7 @@
       "Linux"
     ],
     "DateCreated": "2026-06-12 20:40:00",
-    "DateUpdated": "2026-06-12 12:38:24",
+    "DateUpdated": "2026-12-09 13:24:29",
     "I18n": {
       "en_US": {
         "plugin_name": "World Cup",
@@ -1117,8 +1117,8 @@
     "Id": "b8e3d1a4-6c2f-4a9e-8d71-3f5c0a2e9b16",
     "Name": "i18n:plugin_name",
     "Author": "qianlifeng",
-    "Version": "1.1.1",
-    "MinWoxVersion": "2.5.0",
+    "Version": "1.1.2",
+    "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "i18n:plugin_description",
     "IconUrl": "https://raw.githubusercontent.com/qianlifeng/Wox.Plugin.VideoDownloader/main/images/app.svg",
@@ -1133,7 +1133,7 @@
       "Linux"
     ],
     "DateCreated": "2026-09-01 23:00:00",
-    "DateUpdated": "2026-11-04 00:20:00",
+    "DateUpdated": "2026-12-09 10:10:24",
     "I18n": {
       "en_US": {
         "plugin_name": "Video Downloader",
@@ -1317,8 +1317,8 @@
     "Id": "35E4296B-89E2-492E-977B-0120ECCB5C95",
     "Name": "i18n:plugin_name",
     "Author": "Wox-Launcher",
-    "Version": "0.1.3",
-    "MinWoxVersion": "2.4.2",
+    "Version": "1.0.0",
+    "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "i18n:plugin_description",
     "IconUrl": "https://raw.githubusercontent.com/Wox-launcher/Wox.Plugin.Github/main/images/app.svg",
@@ -1333,7 +1333,7 @@
       "Linux"
     ],
     "DateCreated": "2026-09-06 18:03:00",
-    "DateUpdated": "2026-09-29 15:45:47",
+    "DateUpdated": "2026-12-09 10:06:59",
     "I18n": {
       "en_US": {
         "plugin_name": "GitHub",
@@ -1565,8 +1565,8 @@
     "Id": "074ff6c9-50d1-4c26-9583-c6e48b3c48f2",
     "Name": "i18n:plugin_name",
     "Author": "qianlifeng",
-    "Version": "1.1.5",
-    "MinWoxVersion": "2.5.0",
+    "Version": "1.3.0",
+    "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "i18n:plugin_description",
     "IconUrl": "https://raw.githubusercontent.com/qianlifeng/Wox.Plugin.Stock/main/images/app.png",
@@ -1582,7 +1582,7 @@
       "Linux"
     ],
     "DateCreated": "2026-09-23 22:07:37",
-    "DateUpdated": "2026-11-06 20:46:37",
+    "DateUpdated": "2026-12-09 10:07:09",
     "I18n": {
       "en_US": {
         "plugin_name": "Stock",
@@ -1691,8 +1691,8 @@
     "Id": "c3a91e47-8d2b-4f65-a1c0-6e9b4d7f2a18",
     "Name": "i18n:plugin_name",
     "Author": "Wox-Launcher",
-    "Version": "1.1.2",
-    "MinWoxVersion": "2.4.5",
+    "Version": "1.1.3",
+    "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "i18n:plugin_description",
     "IconUrl": "https://raw.githubusercontent.com/Wox-launcher/Wox.Plugin.Games/refs/heads/main/images/app.svg",
@@ -1705,7 +1705,7 @@
       "Windows"
     ],
     "DateCreated": "2026-09-27 18:21:26",
-    "DateUpdated": "2026-10-04 06:56:06",
+    "DateUpdated": "2026-12-09 10:11:17",
     "I18n": {
       "en_US": {
         "plugin_name": "Games",
@@ -1807,8 +1807,8 @@
     "Id": "44ebc063-a997-473b-a70e-885fa28170ee",
     "Name": "Nbnhhsh",
     "Author": "dragonish",
-    "Version": "1.2.0",
-    "MinWoxVersion": "2.0.4",
+    "Version": "1.3.0",
+    "MinWoxVersion": "2.4.0",
     "Runtime": "python",
     "Description": "「能不能好好说话？」拼音首字母缩写翻译工具",
     "IconUrl": "https://raw.githubusercontent.com/dragonish/Wox.Plugin.Nbnhhsh/main/images/icon.png",
@@ -1823,7 +1823,7 @@
       "Darwin"
     ],
     "DateCreated": "2026-10-13 21:19:11",
-    "DateUpdated": "2026-10-23 10:07:23",
+    "DateUpdated": "2026-11-16 12:20:50",
     "StarCount": 0,
     "DownloadCount": 567
   },
@@ -2082,8 +2082,8 @@
     "Id": "b18d674a-0ae0-4d20-bd11-c5268b069306",
     "Name": "i18n:plugin_timer_plugin_name",
     "Author": "Wox Launcher",
-    "Version": "1.2.0",
-    "MinWoxVersion": "2.5.0",
+    "Version": "1.4.0",
+    "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "i18n:plugin_timer_plugin_description",
     "I18n": {
@@ -2124,7 +2124,7 @@
       "Darwin"
     ],
     "DateCreated": "2026-11-03 16:57:33",
-    "DateUpdated": "2026-11-06 13:07:02",
+    "DateUpdated": "2026-12-09 10:06:43",
     "StarCount": 0,
     "DownloadCount": 22
   },
@@ -2132,8 +2132,8 @@
     "Id": "eaadbcea-c907-4efe-b09b-dfc56e1dc758",
     "Name": "i18n:plugin_dictation_plugin_name",
     "Author": "Wox Launcher",
-    "Version": "1.1.0",
-    "MinWoxVersion": "2.5.0",
+    "Version": "1.1.5",
+    "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "i18n:plugin_dictation_plugin_description",
     "I18n": {
@@ -2174,7 +2174,7 @@
       "Darwin"
     ],
     "DateCreated": "2026-11-03 17:00:42",
-    "DateUpdated": "2026-11-06 13:13:46",
+    "DateUpdated": "2026-12-09 10:10:57",
     "StarCount": 0,
     "DownloadCount": 22
   },
@@ -2238,7 +2238,7 @@
     "Id": "7a8cc425-3b7f-489c-8cac-1294cf61c19b",
     "Name": "JetBrains Projects",
     "Author": "tomsquest",
-    "Version": "1.0.0",
+    "Version": "1.1.0",
     "MinWoxVersion": "2.4.9",
     "Runtime": "python",
     "Description": "Search the recent projects of your JetBrains IDEs and open them",
@@ -2254,14 +2254,14 @@
       "Darwin"
     ],
     "DateCreated": "2026-11-06 20:21:06",
-    "DateUpdated": "2026-11-06 19:21:06"
+    "DateUpdated": "2026-12-12 10:49:38"
   },
   {
     "Id": "2bc0acfb-88c9-49d1-9acf-7d93ab315a53",
     "Name": "i18n:radio_name",
     "Author": "qianlifeng",
-    "Version": "1.1.1",
-    "MinWoxVersion": "2.5.0",
+    "Version": "2.0.0",
+    "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "i18n:radio_description",
     "IconUrl": "https://raw.githubusercontent.com/qianlifeng/Wox.Plugin.Radio/main/images/radio.png",
@@ -2276,7 +2276,7 @@
       "Linux"
     ],
     "DateCreated": "2026-11-08 17:00:20",
-    "DateUpdated": "2026-11-08 10:06:59",
+    "DateUpdated": "2026-12-09 10:09:00",
     "I18n": {
       "en_US": {
         "radio_name": "Radio",
