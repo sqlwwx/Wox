@@ -3,7 +3,7 @@
     "Id": "47b92e1d-fe3a-455f-a70f-c231a3e4c43e",
     "Name": "Obsidian",
     "Author": "qianlifeng",
-    "Version": "1.2.0",
+    "Version": "1.3.2",
     "MinWoxVersion": "2.5.3",
     "Runtime": "WASM",
     "Description": "Wox plugin to manage obsidian vault notes",
@@ -18,7 +18,7 @@
       "Darwin"
     ],
     "DateCreated": "2023-08-29 00:00:00",
-    "DateUpdated": "2026-12-18 06:07:03",
+    "DateUpdated": "2026-12-25 02:14:17",
     "StarCount": 5,
     "DownloadCount": 3383,
     "Permissions": {
@@ -41,14 +41,24 @@
         "Name": "i18n:widget_recent_notes_name",
         "Description": "i18n:widget_recent_notes_description",
         "Template": "list"
+      },
+      {
+        "Id": "favorite-notes",
+        "Name": "i18n:widget_favorite_notes_name",
+        "Description": "i18n:widget_favorite_notes_description",
+        "Template": "list"
       }
     ],
     "I18n": {
       "en_US": {
+        "widget_favorite_notes_description": "Show your favorited Markdown notes from your Obsidian vaults",
+        "widget_favorite_notes_name": "Favorite Obsidian Notes",
         "widget_recent_notes_description": "Show recently modified Markdown notes from your Obsidian vaults",
         "widget_recent_notes_name": "Recent Obsidian Notes"
       },
       "zh_CN": {
+        "widget_favorite_notes_description": "显示 Obsidian 笔记库中已收藏的 Markdown 笔记",
+        "widget_favorite_notes_name": "Obsidian 收藏笔记",
         "widget_recent_notes_description": "显示 Obsidian 笔记库中最近修改的 Markdown 笔记",
         "widget_recent_notes_name": "Obsidian 最近笔记"
       }
@@ -58,7 +68,7 @@
     "Id": "bf145a9f-4976-4486-a671-d44eb64c7cd0",
     "Name": "Sum Selection Numbers",
     "Author": "Wox-launcher",
-    "Version": "1.0.0",
+    "Version": "1.0.2",
     "MinWoxVersion": "2.5.2",
     "Runtime": "WASM",
     "Description": "Sum Selection Numbers",
@@ -74,7 +84,7 @@
       "Linux"
     ],
     "DateCreated": "2024-02-03 15:49:00",
-    "DateUpdated": "2026-12-09 13:24:20",
+    "DateUpdated": "2026-12-25 02:14:28",
     "StarCount": 1,
     "DownloadCount": 2484,
     "Permissions": {
@@ -87,8 +97,8 @@
     "Id": "09ea2847-929c-440a-aa2c-9b74bcaae69f",
     "Name": "DeepL translator",
     "Author": "Wox-launcher",
-    "Version": "1.0.0",
-    "MinWoxVersion": "2.5.2",
+    "Version": "1.1.4",
+    "MinWoxVersion": "2.5.4",
     "Runtime": "WASM",
     "Description": "DeepL translation plugin for Wox",
     "IconUrl": "https://raw.githubusercontent.com/Wox-launcher/Wox.Plugin.DeepL/main/images/app.png",
@@ -103,7 +113,7 @@
       "Linux"
     ],
     "DateCreated": "2024-02-23 19:09:00",
-    "DateUpdated": "2026-12-09 13:23:40",
+    "DateUpdated": "2026-12-25 03:26:02",
     "StarCount": 1,
     "DownloadCount": 3854,
     "Permissions": {
@@ -112,7 +122,8 @@
         "api.deepl.com"
       ],
       "Capabilities": [
-        "clipboard_write"
+        "clipboard_write",
+        "window"
       ]
     }
   },
@@ -142,7 +153,7 @@
     "Id": "b5f1cd20-c38f-4c5f-8450-fdd066928e98",
     "Name": "Moodist",
     "Author": "qianlifeng",
-    "Version": "1.1.0",
+    "Version": "1.1.2",
     "MinWoxVersion": "2.5.2",
     "Runtime": "WASM",
     "Description": "Ambient sounds for focus and calm. Inspired by https://github.com/remvze/moodist",
@@ -157,7 +168,7 @@
       "Darwin"
     ],
     "DateCreated": "2024-06-06 23:51:00",
-    "DateUpdated": "2026-12-13 06:49:35",
+    "DateUpdated": "2026-12-25 02:17:32",
     "StarCount": 0,
     "DownloadCount": 2534,
     "Permissions": {
@@ -185,7 +196,7 @@
     "Id": "aeb94d3d-9c39-4917-9cd0-a4cde95433a2",
     "Name": "Spotify",
     "Author": "Wox-launcher",
-    "Version": "1.1.0",
+    "Version": "1.1.2",
     "MinWoxVersion": "2.5.2",
     "Runtime": "WASM",
     "Description": "Spotify integration",
@@ -201,7 +212,7 @@
       "Linux"
     ],
     "DateCreated": "2024-07-05 15:00:00",
-    "DateUpdated": "2026-12-13 06:46:48",
+    "DateUpdated": "2026-12-25 02:14:33",
     "StarCount": 4,
     "DownloadCount": 3068,
     "Permissions": {
@@ -246,7 +257,7 @@
     "Id": "9575a1fc-d81b-4947-bcce-bd075f118f3e",
     "Name": "RSS Reader",
     "Author": "qianlifeng",
-    "Version": "1.1.0",
+    "Version": "1.1.2",
     "MinWoxVersion": "2.5.2",
     "Runtime": "WASM",
     "Description": "Read RSS feeds",
@@ -262,7 +273,7 @@
       "Linux"
     ],
     "DateCreated": "2024-08-07 14:00:00",
-    "DateUpdated": "2026-12-13 06:49:42",
+    "DateUpdated": "2026-12-25 02:14:23",
     "StarCount": 1,
     "DownloadCount": 2519,
     "Permissions": {
@@ -315,7 +326,7 @@
     "Id": "6f920562-1570-4e63-991b-0b39e7d4a2e9",
     "Name": "每日60秒新闻",
     "Author": "qianlifeng",
-    "Version": "2.1.0",
+    "Version": "2.1.2",
     "MinWoxVersion": "2.5.2",
     "Runtime": "WASM",
     "Description": "基于 https://60s.viki.moe/v2/60s 的每日新闻展示",
@@ -331,7 +342,7 @@
       "Linux"
     ],
     "DateCreated": "2025-08-25 21:15:00",
-    "DateUpdated": "2026-12-13 06:45:47",
+    "DateUpdated": "2026-12-25 02:13:52",
     "StarCount": 4,
     "Permissions": {
       "Network": [
@@ -367,7 +378,7 @@
     "Id": "25cb95b8-af4c-4ccb-82d6-38843a9999c1",
     "Name": "UUID Generator",
     "Author": "qianlifeng",
-    "Version": "2.0.0",
+    "Version": "2.0.2",
     "MinWoxVersion": "2.5.2",
     "Runtime": "WASM",
     "Description": "Generate various types of UUIDs",
@@ -383,7 +394,7 @@
       "Linux"
     ],
     "DateCreated": "2025-11-15 23:15:00",
-    "DateUpdated": "2026-12-09 13:49:34",
+    "DateUpdated": "2026-12-25 02:14:45",
     "StarCount": 0,
     "Permissions": {
       "Capabilities": [
@@ -396,7 +407,7 @@
     "Id": "36fa2371-144c-4f53-98bb-874f77b21849",
     "Name": "Mole",
     "Author": "qianlifeng",
-    "Version": "1.0.1",
+    "Version": "1.0.3",
     "MinWoxVersion": "2.5.2",
     "Runtime": "python",
     "Description": "Dig deep like a mole to optimize you Mac",
@@ -410,7 +421,7 @@
       "Darwin"
     ],
     "DateCreated": "2025-11-26 22:15:00",
-    "DateUpdated": "2026-12-09 10:09:42",
+    "DateUpdated": "2026-12-25 02:14:18",
     "StarCount": 2,
     "DownloadCount": 1693
   },
@@ -418,7 +429,7 @@
     "Id": "d4cf7d41-5cc2-4c21-8ee6-fbd6ca950c6a",
     "Name": "Recent Files",
     "Author": "qianlifeng",
-    "Version": "1.0.0",
+    "Version": "1.0.1",
     "MinWoxVersion": "2.0.0",
     "Runtime": "script",
     "Description": "List recently used files",
@@ -432,14 +443,14 @@
       "windows"
     ],
     "DateCreated": "2025-12-12 21:06:00",
-    "DateUpdated": "2025-12-12 21:06:00",
+    "DateUpdated": "2026-12-26 17:03:53",
     "StarCount": 0
   },
   {
     "Id": "8b8a1b35-3d9e-4d7d-9f2e-3b1d0b7f9e10",
     "Name": "IP Geolocation",
     "Author": "qianlifeng",
-    "Version": "1.0.1",
+    "Version": "1.0.2",
     "MinWoxVersion": "2.0.0",
     "Runtime": "script",
     "Description": "Show local/public IPs and query geolocation via ip-api.com",
@@ -456,14 +467,14 @@
       "linux"
     ],
     "DateCreated": "2025-12-13 15:12:00",
-    "DateUpdated": "2026-01-08 20:06:18",
+    "DateUpdated": "2026-12-26 17:03:54",
     "StarCount": 0
   },
   {
     "Id": "9014abc5-7a57-46c4-8961-abf3d8f1b008",
     "Name": "i18n:plugin_name",
     "Author": "Wox-launcher",
-    "Version": "0.0.3",
+    "Version": "0.0.5",
     "MinWoxVersion": "2.0.0",
     "Runtime": "nodejs",
     "Description": "i18n:plugin_desc",
@@ -478,7 +489,7 @@
       "darwin"
     ],
     "DateCreated": "2025-12-15 16:47:00",
-    "DateUpdated": "2026-04-29 00:33:11",
+    "DateUpdated": "2026-12-25 02:13:55",
     "I18n": {
       "en_US": {
         "plugin_name": "Color Picker",
@@ -496,7 +507,7 @@
     "Id": "c6f8712d-18a5-46f2-92e1-603964f4dd00",
     "Name": "Strava",
     "Author": "Wox-launcher",
-    "Version": "1.1.0",
+    "Version": "1.1.2",
     "MinWoxVersion": "2.5.2",
     "Runtime": "WASM",
     "Description": "i18n:plugin_description",
@@ -512,7 +523,7 @@
       "linux"
     ],
     "DateCreated": "2025-12-26 14:47:00",
-    "DateUpdated": "2026-12-13 06:46:55",
+    "DateUpdated": "2026-12-25 02:14:37",
     "I18n": {
       "en_US": {
         "plugin_description": "A plugin to interact with Strava workouts",
@@ -559,7 +570,7 @@
     "Id": "cb491ba6-e73f-4434-922e-738a55f87558",
     "Name": "i18n:plugin_name",
     "Author": "Wox-launcher",
-    "Version": "0.0.5",
+    "Version": "0.0.7",
     "MinWoxVersion": "2.5.2",
     "Runtime": "python",
     "Description": "i18n:plugin_description",
@@ -575,7 +586,7 @@
       "linux"
     ],
     "DateCreated": "2025-12-27 19:55:00",
-    "DateUpdated": "2026-12-09 10:09:27",
+    "DateUpdated": "2026-12-25 02:14:08",
     "I18n": {
       "en_US": {
         "plugin_name": "Kill Process",
@@ -593,7 +604,7 @@
     "Id": "407fdbba-bdab-4bc1-aa09-b46e811155a6",
     "Name": "LocalSend",
     "Author": "qianlifeng",
-    "Version": "0.1.6",
+    "Version": "0.1.8",
     "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "i18n:plugin_description",
@@ -609,7 +620,7 @@
       "linux"
     ],
     "DateCreated": "2026-01-02 22:40:00",
-    "DateUpdated": "2026-12-09 10:08:59",
+    "DateUpdated": "2026-12-25 02:14:10",
     "I18n": {
       "en_US": {
         "plugin_description": "Share files via LocalSend protocol"
@@ -625,7 +636,7 @@
     "Id": "66c21ce1-f296-49dd-b75b-f05e76743c93",
     "Name": "Memos",
     "Author": "qianlifeng",
-    "Version": "1.1.0",
+    "Version": "1.1.2",
     "MinWoxVersion": "2.5.2",
     "Runtime": "WASM",
     "Description": "i18n:plugin_description",
@@ -641,7 +652,7 @@
       "linux"
     ],
     "DateCreated": "2026-01-05 15:40:00",
-    "DateUpdated": "2026-12-13 06:46:14",
+    "DateUpdated": "2026-12-25 02:14:11",
     "I18n": {
       "en_US": {
         "plugin_description": "Memos - View list, search, and create memos",
@@ -706,7 +717,7 @@
     "Id": "8f8d2954-4ef6-4b0f-ba53-a816fe095acc",
     "Name": "Iconify",
     "Author": "Wox-launcher",
-    "Version": "1.0.0",
+    "Version": "1.0.2",
     "MinWoxVersion": "2.5.2",
     "Runtime": "WASM",
     "Description": "i18n:plugin_description",
@@ -722,7 +733,7 @@
       "Linux"
     ],
     "DateCreated": "2026-03-08 15:56:00",
-    "DateUpdated": "2026-12-09 10:09:16",
+    "DateUpdated": "2026-12-25 02:14:07",
     "I18n": {
       "en_US": {
         "plugin_description": "Search Iconify icons - Home of open source icon sets"
@@ -747,7 +758,7 @@
     "Id": "2f326a0c-cd9f-4ddf-9b45-f8abf082283f",
     "Name": "i18n:plugin_name",
     "Author": "Wox-launcher",
-    "Version": "0.9.1",
+    "Version": "0.9.3",
     "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "i18n:plugin_desc",
@@ -763,7 +774,7 @@
       "Linux"
     ],
     "DateCreated": "2026-03-08 15:56:00",
-    "DateUpdated": "2026-12-17 07:54:54",
+    "DateUpdated": "2026-12-25 02:13:52",
     "I18n": {
       "en_US": {
         "plugin_desc": "Show AI rate limits inside Wox",
@@ -793,7 +804,7 @@
     "Id": "a1b2c3d4-e5f6-7a8b-9c0d-1e2f3a4b5c6d",
     "Name": "i18n:plugin_name",
     "Author": "qianlifeng",
-    "Version": "1.1.0",
+    "Version": "1.1.2",
     "MinWoxVersion": "2.5.2",
     "Runtime": "WASM",
     "Description": "i18n:plugin_description",
@@ -809,7 +820,7 @@
       "Linux"
     ],
     "DateCreated": "2026-03-17 21:20:46",
-    "DateUpdated": "2026-12-13 06:46:34",
+    "DateUpdated": "2026-12-25 02:14:23",
     "I18n": {
       "en_US": {
         "plugin_description": "Quick search and manage local Git projects",
@@ -850,7 +861,7 @@
     "Id": "6dd42f91-009d-4d14-909c-97f25454eea7",
     "Name": "i18n:plugin_name",
     "Author": "qianlifeng",
-    "Version": "0.2.0",
+    "Version": "0.2.2",
     "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "i18n:plugin_description",
@@ -866,7 +877,7 @@
       "Linux"
     ],
     "DateCreated": "2026-03-18 11:14:02",
-    "DateUpdated": "2026-12-13 08:24:58",
+    "DateUpdated": "2026-12-25 02:13:52",
     "I18n": {
       "en_US": {
         "plugin_description": "Keep your computer awake",
@@ -939,7 +950,7 @@
     "Id": "6987b7b1-89da-41ef-bab3-d1ba2e3daba0",
     "Name": "Everything",
     "Author": "qianlifeng",
-    "Version": "0.1.5",
+    "Version": "0.1.7",
     "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "Search files with Everything on Windows",
@@ -953,7 +964,7 @@
       "Windows"
     ],
     "DateCreated": "2026-04-22 20:40:30",
-    "DateUpdated": "2026-12-09 10:11:32",
+    "DateUpdated": "2026-12-25 02:13:57",
     "StarCount": 2,
     "DownloadCount": 7849
   },
@@ -961,7 +972,7 @@
     "Id": "0057ebd4-1a85-4653-8bfa-d51557c0c7a1",
     "Name": "i18n:plugin_name",
     "Author": "qianlifeng",
-    "Version": "0.0.3",
+    "Version": "0.0.5",
     "MinWoxVersion": "2.5.2",
     "Runtime": "python",
     "Description": "i18n:plugin_description",
@@ -977,7 +988,7 @@
       "Linux"
     ],
     "DateCreated": "2026-04-26 15:15:06",
-    "DateUpdated": "2026-12-09 10:09:50",
+    "DateUpdated": "2026-12-25 02:14:47",
     "I18n": {
       "en_US": {
         "plugin_name": "Unsplash",
@@ -1067,7 +1078,7 @@
     "Id": "ea521bb8-4414-44be-bf42-4b2851ae32ad",
     "Name": "i18n:plugin_name",
     "Author": "qianlifeng",
-    "Version": "0.1.1",
+    "Version": "0.1.3",
     "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "i18n:plugin_description",
@@ -1083,7 +1094,7 @@
       "Linux"
     ],
     "DateCreated": "2026-05-06 19:48:30",
-    "DateUpdated": "2026-12-09 10:09:51",
+    "DateUpdated": "2026-12-25 02:15:31",
     "I18n": {
       "en_US": {
         "plugin_name": "RImage",
@@ -1101,7 +1112,7 @@
     "Id": "94fbbf13-3bd3-4a26-b710-96e8ecda59ac",
     "Name": "i18n:plugin_name",
     "Author": "qianlifeng",
-    "Version": "0.0.1",
+    "Version": "0.0.8",
     "MinWoxVersion": "2.1.0",
     "Runtime": "nodejs",
     "Description": "i18n:plugin_description",
@@ -1116,7 +1127,7 @@
       "Darwin"
     ],
     "DateCreated": "2026-05-20 21:29:31",
-    "DateUpdated": "2026-05-20 13:25:35",
+    "DateUpdated": "2026-12-25 02:14:05",
     "I18n": {
       "en_US": {
         "plugin_name": "HotkeyTrigger",
@@ -1134,7 +1145,7 @@
     "Id": "2662238b-f605-4f99-a90e-e08e1dec2772",
     "Name": "i18n:plugin_name",
     "Author": "Wox-Launcher",
-    "Version": "1.1.0",
+    "Version": "1.1.2",
     "MinWoxVersion": "2.5.2",
     "Runtime": "WASM",
     "Description": "i18n:plugin_description",
@@ -1150,7 +1161,7 @@
       "Linux"
     ],
     "DateCreated": "2026-06-12 20:40:00",
-    "DateUpdated": "2026-12-13 06:47:00",
+    "DateUpdated": "2026-12-25 02:14:55",
     "I18n": {
       "en_US": {
         "plugin_description": "See FIFA World Cup 2026 matches, results, and live scores.",
@@ -1292,7 +1303,7 @@
     "Id": "c3e8a1d4-7b2f-4f19-9e6a-2d5c8b1a4f70",
     "Name": "Timestamp",
     "Author": "qianlifeng",
-    "Version": "2.0.0",
+    "Version": "2.0.2",
     "MinWoxVersion": "2.5.2",
     "Runtime": "WASM",
     "Description": "Convert between Unix timestamps and datetime strings",
@@ -1309,7 +1320,7 @@
       "Linux"
     ],
     "DateCreated": "2026-08-31 18:54:00",
-    "DateUpdated": "2026-12-09 13:49:43",
+    "DateUpdated": "2026-12-25 02:14:42",
     "StarCount": 0,
     "Permissions": {
       "Capabilities": [
@@ -1322,7 +1333,7 @@
     "Id": "c3e8a7d2-4b1f-4e6a-9d2c-8f5a1b0e7c34",
     "Name": "i18n:plugin_name",
     "Author": "qianlifeng",
-    "Version": "1.1.0",
+    "Version": "1.1.1",
     "MinWoxVersion": "2.4.9",
     "Runtime": "python",
     "Description": "i18n:plugin_description",
@@ -1336,7 +1347,7 @@
       "Windows"
     ],
     "DateCreated": "2026-09-01 22:55:00",
-    "DateUpdated": "2026-11-01 03:04:58",
+    "DateUpdated": "2026-12-26 17:04:12",
     "I18n": {
       "en_US": {
         "plugin_name": "Scoop",
@@ -1353,7 +1364,7 @@
     "Id": "b8e3d1a4-6c2f-4a9e-8d71-3f5c0a2e9b16",
     "Name": "i18n:plugin_name",
     "Author": "qianlifeng",
-    "Version": "1.1.2",
+    "Version": "1.1.4",
     "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "i18n:plugin_description",
@@ -1369,7 +1380,7 @@
       "Linux"
     ],
     "DateCreated": "2026-09-01 23:00:00",
-    "DateUpdated": "2026-12-09 10:10:24",
+    "DateUpdated": "2026-12-25 01:06:17",
     "I18n": {
       "en_US": {
         "plugin_name": "Video Downloader",
@@ -1387,7 +1398,7 @@
     "Id": "a7c3e9f2-4b81-4d6e-9f1a-2c8d5e0b7a13",
     "Name": "i18n:plugin_name",
     "Author": "qianlifeng",
-    "Version": "2.1.0",
+    "Version": "2.1.3",
     "MinWoxVersion": "2.5.2",
     "Runtime": "WASM",
     "Description": "i18n:plugin_description",
@@ -1403,7 +1414,7 @@
       "Linux"
     ],
     "DateCreated": "2026-09-01 23:37:00",
-    "DateUpdated": "2026-12-13 06:46:07",
+    "DateUpdated": "2026-12-25 02:14:02",
     "I18n": {
       "en_US": {
         "plugin_description": "Browse Hacker News stories and discussions",
@@ -1443,7 +1454,7 @@
     "Id": "e6c4a8b1-2f7d-4c19-9a5e-8d3b1f0e6a24",
     "Name": "i18n:plugin_name",
     "Author": "qianlifeng",
-    "Version": "1.2.0",
+    "Version": "1.2.1",
     "MinWoxVersion": "2.4.2",
     "Runtime": "python",
     "Description": "i18n:plugin_description",
@@ -1459,7 +1470,7 @@
       "Linux"
     ],
     "DateCreated": "2026-09-02 22:29:00",
-    "DateUpdated": "2026-09-02 22:29:00",
+    "DateUpdated": "2026-12-26 17:04:14",
     "I18n": {
       "en_US": {
         "plugin_name": "Speedtest",
@@ -1476,7 +1487,7 @@
     "Id": "a7f3b2c1-9d4e-4f6a-8b2c-1e5d9a3f7b24",
     "Name": "i18n:plugin_name",
     "Author": "qianlifeng",
-    "Version": "1.0.4",
+    "Version": "1.0.5",
     "MinWoxVersion": "2.0.0",
     "Runtime": "script",
     "Description": "i18n:plugin_description",
@@ -1492,7 +1503,7 @@
       "Darwin"
     ],
     "DateCreated": "2026-09-02 22:40:00",
-    "DateUpdated": "2026-09-02 22:40:00",
+    "DateUpdated": "2026-12-26 17:04:15",
     "I18n": {
       "en_US": {
         "plugin_name": "Sound Switch",
@@ -1509,7 +1520,7 @@
     "Id": "a8c4e2b1-6d3f-4a19-9e7c-2b5f0d8a1c63",
     "Name": "i18n:plugin_name",
     "Author": "qianlifeng",
-    "Version": "3.0.0",
+    "Version": "3.0.2",
     "MinWoxVersion": "2.5.2",
     "Runtime": "WASM",
     "Description": "i18n:plugin_description",
@@ -1525,7 +1536,7 @@
       "Linux"
     ],
     "DateCreated": "2026-09-02 23:40:00",
-    "DateUpdated": "2026-12-09 13:50:50",
+    "DateUpdated": "2026-12-25 02:14:01",
     "I18n": {
       "en_US": {
         "plugin_name": "Gif Search",
@@ -1597,7 +1608,7 @@
     "Id": "35E4296B-89E2-492E-977B-0120ECCB5C95",
     "Name": "i18n:plugin_name",
     "Author": "Wox-Launcher",
-    "Version": "1.2.1",
+    "Version": "1.2.3",
     "MinWoxVersion": "2.5.2",
     "Runtime": "wasm",
     "Description": "i18n:plugin_description",
@@ -1613,7 +1624,7 @@
       "Linux"
     ],
     "DateCreated": "2026-09-06 18:03:00",
-    "DateUpdated": "2026-12-17 01:40:02",
+    "DateUpdated": "2026-12-25 02:14:02",
     "I18n": {
       "en_US": {
         "plugin_description": "Manage GitHub issues and notifications",
@@ -1677,7 +1688,7 @@
     "Id": "b7e2c4a1-8f3d-4e91-9c6a-2d5b1a0e8f47",
     "Name": "i18n:plugin_name",
     "Author": "qianlifeng",
-    "Version": "1.0.0",
+    "Version": "1.0.1",
     "MinWoxVersion": "2.4.2",
     "Runtime": "python",
     "Description": "i18n:plugin_description",
@@ -1693,7 +1704,7 @@
       "Linux"
     ],
     "DateCreated": "2026-09-09 12:42:00",
-    "DateUpdated": "2026-09-09 12:42:00",
+    "DateUpdated": "2026-12-26 17:04:18",
     "I18n": {
       "en_US": {
         "plugin_name": "Lock Keybord",
@@ -1710,7 +1721,7 @@
     "Id": "7c3e9a14-6b2d-4f81-9e5a-1d8c4b0f2a67",
     "Name": "i18n:plugin_name",
     "Author": "qianlifeng",
-    "Version": "1.0.0",
+    "Version": "1.0.1",
     "MinWoxVersion": "2.4.4",
     "Runtime": "python",
     "Description": "i18n:plugin_description",
@@ -1726,7 +1737,7 @@
       "Linux"
     ],
     "DateCreated": "2026-09-14 22:24:09",
-    "DateUpdated": "2026-09-14 22:24:09",
+    "DateUpdated": "2026-12-26 17:04:18",
     "I18n": {
       "en_US": {
         "plugin_name": "Droppy",
@@ -1767,7 +1778,7 @@
     "Id": "955c78fd-35f4-470c-975c-474e1dc96d5a",
     "Name": "i18n:plugin_name",
     "Author": "qianlifeng",
-    "Version": "1.0.1",
+    "Version": "1.0.2",
     "MinWoxVersion": "2.4.2",
     "Runtime": "nodejs",
     "Description": "i18n:plugin_description",
@@ -1783,7 +1794,7 @@
       "Linux"
     ],
     "DateCreated": "2026-09-20 18:51:04",
-    "DateUpdated": "2026-09-24 03:06:52",
+    "DateUpdated": "2026-12-26 17:04:19",
     "I18n": {
       "en_US": {
         "plugin_name": "JSON Formatter",
@@ -1800,7 +1811,7 @@
     "Id": "cd22fbe8-af21-47c9-8ead-9484ad5abc2b",
     "Name": "i18n:plugin_name",
     "Author": "qianlifeng",
-    "Version": "2.0.0",
+    "Version": "2.0.2",
     "MinWoxVersion": "2.5.2",
     "Runtime": "WASM",
     "Description": "i18n:plugin_description",
@@ -1816,7 +1827,7 @@
       "Linux"
     ],
     "DateCreated": "2026-09-20 22:27:17",
-    "DateUpdated": "2026-12-09 13:50:04",
+    "DateUpdated": "2026-12-25 02:14:28",
     "I18n": {
       "en_US": {
         "plugin_name": "Random Data Generator",
@@ -1840,7 +1851,7 @@
     "Id": "a0d52aa9-0401-492a-aeda-7a64e16ac2e9",
     "Name": "i18n:plugin_name",
     "Author": "qianlifeng",
-    "Version": "2.0.0",
+    "Version": "2.0.2",
     "MinWoxVersion": "2.5.2",
     "Runtime": "WASM",
     "Description": "i18n:plugin_description",
@@ -1856,7 +1867,7 @@
       "Linux"
     ],
     "DateCreated": "2026-09-21 10:44:52",
-    "DateUpdated": "2026-12-09 13:50:22",
+    "DateUpdated": "2026-12-25 02:14:56",
     "I18n": {
       "en_US": {
         "plugin_name": "YouTube",
@@ -1884,7 +1895,7 @@
     "Id": "074ff6c9-50d1-4c26-9583-c6e48b3c48f2",
     "Name": "i18n:plugin_name",
     "Author": "qianlifeng",
-    "Version": "1.4.0",
+    "Version": "1.5.2",
     "MinWoxVersion": "2.5.2",
     "Runtime": "WASM",
     "Description": "i18n:plugin_description",
@@ -1901,7 +1912,7 @@
       "Linux"
     ],
     "DateCreated": "2026-09-23 22:07:37",
-    "DateUpdated": "2026-12-13 08:22:43",
+    "DateUpdated": "2026-12-25 02:14:35",
     "I18n": {
       "en_US": {
         "plugin_description": "Look up A-share, Hong Kong, and US quotes.",
@@ -1909,7 +1920,7 @@
         "setting_watchlist": "Watchlist",
         "widget_stock_chart": "Stock chart",
         "widget_stock_chart_description": "Latest price, daily change and price history, one stock per page.",
-        "widget_watchlist_description": "Prices and daily changes for the first 12 stocks in your watchlist."
+        "widget_watchlist_description": "Prices and daily changes for all stocks in your watchlist."
       },
       "zh_CN": {
         "plugin_description": "查询 A 股、港股和美股报价。",
@@ -1917,7 +1928,7 @@
         "setting_watchlist": "自选股",
         "widget_stock_chart": "个股走势",
         "widget_stock_chart_description": "每页显示一只股票的最新价、当日涨跌幅和历史走势。",
-        "widget_watchlist_description": "查看自选列表中前 12 只股票的价格和当日涨跌幅。"
+        "widget_watchlist_description": "查看自选列表中所有股票的价格和当日涨跌幅。"
       }
     },
     "StarCount": 0,
@@ -1981,7 +1992,7 @@
     "Id": "7c1a0e4e-6b2d-4f5a-9c31-2a8e5d0b7f14",
     "Name": "i18n:plugin_name",
     "Author": "qianlifeng",
-    "Version": "2.1.0",
+    "Version": "2.1.2",
     "MinWoxVersion": "2.5.2",
     "Runtime": "WASM",
     "Description": "i18n:plugin_description",
@@ -1997,7 +2008,7 @@
       "Linux"
     ],
     "DateCreated": "2026-09-24 09:59:55",
-    "DateUpdated": "2026-12-13 06:49:55",
+    "DateUpdated": "2026-12-25 02:14:50",
     "I18n": {
       "en_US": {
         "plugin_description": "Current weather and the next few days from wttr.in.",
@@ -2037,7 +2048,7 @@
     "Id": "32457cd4-8e0d-4826-a9f6-1656d7197202",
     "Name": "i18n:plugin_name",
     "Author": "qianlifeng",
-    "Version": "2.0.0",
+    "Version": "2.0.2",
     "MinWoxVersion": "2.5.2",
     "Runtime": "WASM",
     "Description": "i18n:plugin_description",
@@ -2053,7 +2064,7 @@
       "Linux"
     ],
     "DateCreated": "2026-09-24 11:12:59",
-    "DateUpdated": "2026-12-09 13:49:52",
+    "DateUpdated": "2026-12-25 02:14:51",
     "I18n": {
       "en_US": {
         "plugin_name": "Word Count",
@@ -2077,7 +2088,7 @@
     "Id": "c3a91e47-8d2b-4f65-a1c0-6e9b4d7f2a18",
     "Name": "i18n:plugin_name",
     "Author": "Wox-Launcher",
-    "Version": "1.2.0",
+    "Version": "1.2.2",
     "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "i18n:plugin_description",
@@ -2091,7 +2102,7 @@
       "Windows"
     ],
     "DateCreated": "2026-09-27 18:21:26",
-    "DateUpdated": "2026-12-13 06:45:53",
+    "DateUpdated": "2026-12-25 02:14:00",
     "I18n": {
       "en_US": {
         "plugin_description": "Search installed games from Steam, Epic, GOG, Ubisoft Connect, EA, Battle.net, Xbox, and itch.io.",
@@ -2124,7 +2135,7 @@
     "Id": "9d778a44-0185-4cd5-81eb-b7b019fd7c3f",
     "Name": "IMDB",
     "Author": "qianlifeng",
-    "Version": "2.0.0",
+    "Version": "2.0.2",
     "MinWoxVersion": "2.5.2",
     "Runtime": "WASM",
     "Description": "Search TMDB movies and TV, with posters and ratings",
@@ -2140,7 +2151,7 @@
       "Linux"
     ],
     "DateCreated": "2026-09-30 20:31:39",
-    "DateUpdated": "2026-12-09 13:50:41",
+    "DateUpdated": "2026-12-25 02:14:06",
     "StarCount": 0,
     "Permissions": {
       "Network": [
@@ -2159,7 +2170,7 @@
     "Id": "c4a8e2b7-1d63-4f90-8a55-6e0b9d3c7f21",
     "Name": "i18n:plugin_name",
     "Author": "qianlifeng",
-    "Version": "1.0.0",
+    "Version": "1.0.1",
     "MinWoxVersion": "2.4.5",
     "Runtime": "nodejs",
     "Description": "i18n:plugin_description",
@@ -2175,7 +2186,7 @@
       "Linux"
     ],
     "DateCreated": "2026-10-05 17:43:15",
-    "DateUpdated": "2026-10-05 17:43:15",
+    "DateUpdated": "2026-12-26 17:04:26",
     "I18n": {
       "en_US": {
         "plugin_name": "Clash Verge",
@@ -2483,7 +2494,7 @@
     "Id": "c5dfb872-03a5-413a-96e3-438339e4d238",
     "Name": "Window Pin",
     "Author": "qianlifeng",
-    "Version": "1.0.2",
+    "Version": "1.0.3",
     "MinWoxVersion": "2.4.7",
     "Runtime": "nodejs",
     "Description": "Keep Windows applications above other windows",
@@ -2497,14 +2508,14 @@
       "Windows"
     ],
     "DateCreated": "2026-10-29 19:02:24",
-    "DateUpdated": "2026-10-29 22:38:13",
+    "DateUpdated": "2026-12-26 17:04:32",
     "StarCount": 0
   },
   {
     "Id": "b18d674a-0ae0-4d20-bd11-c5268b069306",
     "Name": "i18n:plugin_timer_plugin_name",
     "Author": "Wox Launcher",
-    "Version": "1.5.0",
+    "Version": "1.5.2",
     "MinWoxVersion": "2.5.2",
     "Runtime": "WASM",
     "Description": "i18n:plugin_timer_plugin_description",
@@ -2552,7 +2563,7 @@
       "Darwin"
     ],
     "DateCreated": "2026-11-03 16:57:33",
-    "DateUpdated": "2026-12-13 06:49:48",
+    "DateUpdated": "2026-12-25 02:14:40",
     "StarCount": 0,
     "DownloadCount": 971,
     "Permissions": {
@@ -2574,7 +2585,7 @@
     "Id": "eaadbcea-c907-4efe-b09b-dfc56e1dc758",
     "Name": "i18n:plugin_dictation_plugin_name",
     "Author": "Wox Launcher",
-    "Version": "1.1.5",
+    "Version": "1.1.7",
     "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "i18n:plugin_dictation_plugin_description",
@@ -2616,7 +2627,7 @@
       "Darwin"
     ],
     "DateCreated": "2026-11-03 17:00:42",
-    "DateUpdated": "2026-12-09 10:10:57",
+    "DateUpdated": "2026-12-25 02:13:57",
     "StarCount": 1,
     "DownloadCount": 926
   },
@@ -2704,7 +2715,7 @@
     "Id": "2bc0acfb-88c9-49d1-9acf-7d93ab315a53",
     "Name": "i18n:radio_name",
     "Author": "qianlifeng",
-    "Version": "2.1.0",
+    "Version": "2.1.2",
     "MinWoxVersion": "2.5.2",
     "Runtime": "wasm",
     "Description": "i18n:radio_description",
@@ -2720,7 +2731,7 @@
       "Linux"
     ],
     "DateCreated": "2026-11-08 17:00:20",
-    "DateUpdated": "2026-12-13 06:46:41",
+    "DateUpdated": "2026-12-25 02:14:23",
     "I18n": {
       "en_US": {
         "radio_description": "Play internet radio in Wox",
@@ -3241,7 +3252,7 @@
     "Id": "4d8b0a4e-1fd5-4d96-9c51-6d64793683fa",
     "Name": "i18n:plugin_notes_plugin_name",
     "Author": "Wox Launcher",
-    "Version": "1.1.0",
+    "Version": "1.1.2",
     "MinWoxVersion": "2.5.2",
     "Runtime": "wasm",
     "Description": "i18n:plugin_notes_plugin_description",
@@ -3257,7 +3268,7 @@
       "Darwin"
     ],
     "DateCreated": "2026-12-09 18:13:15",
-    "DateUpdated": "2026-12-13 06:46:19",
+    "DateUpdated": "2026-12-25 02:14:17",
     "Permissions": {
       "Capabilities": [
         "window",
@@ -3635,7 +3646,7 @@
     "Id": "83303aa5-2241-4805-9fb2-beec03f5a76c",
     "Name": "i18n:plugin_name",
     "Author": "Tyarel8",
-    "Version": "1.5.0",
+    "Version": "1.10.0",
     "MinWoxVersion": "2.5.2",
     "Runtime": "nodejs",
     "Description": "i18n:plugin_description",
@@ -3651,7 +3662,7 @@
       "Linux"
     ],
     "DateCreated": "2026-12-13 17:56:25",
-    "DateUpdated": "2026-12-17 23:22:14",
+    "DateUpdated": "2026-12-23 08:37:13",
     "I18n": {
       "en_US": {
         "plugin_name": "Lua Scripts",
@@ -3700,7 +3711,51 @@
       }
     },
     "StarCount": 0,
-    "DownloadCount": 3
+    "DownloadCount": 3,
+    "Widgets": [
+      {
+        "Id": "lua-stats",
+        "Name": "LuaScripts widget (stats)",
+        "Description": "Generic LuaScripts stats widget; set Script to the Lua command serving it",
+        "Template": "stats"
+      },
+      {
+        "Id": "lua-gauges",
+        "Name": "LuaScripts widget (gauges)",
+        "Description": "Generic LuaScripts gauges widget; set Script to the Lua command serving it",
+        "Template": "gauges"
+      },
+      {
+        "Id": "lua-charts",
+        "Name": "LuaScripts widget (charts)",
+        "Description": "Generic LuaScripts charts widget; set Script to the Lua command serving it",
+        "Template": "charts"
+      },
+      {
+        "Id": "lua-list",
+        "Name": "LuaScripts widget (list)",
+        "Description": "Generic LuaScripts list widget; set Script to the Lua command serving it",
+        "Template": "list"
+      },
+      {
+        "Id": "lua-status",
+        "Name": "LuaScripts widget (status)",
+        "Description": "Generic LuaScripts status widget; set Script to the Lua command serving it",
+        "Template": "status"
+      },
+      {
+        "Id": "lua-timer",
+        "Name": "LuaScripts widget (timer)",
+        "Description": "Generic LuaScripts timer widget; set Script to the Lua command serving it",
+        "Template": "timer"
+      },
+      {
+        "Id": "lua-media",
+        "Name": "LuaScripts widget (media)",
+        "Description": "Generic LuaScripts media widget; set Script to the Lua command serving it",
+        "Template": "media"
+      }
+    ]
   },
   {
     "Id": "0a8c9e8d-2712-428c-8640-2ec054b14348",
@@ -4083,8 +4138,8 @@
     "Id": "cd539212-a5c3-4b12-99be-ed2312100665",
     "Name": "Argus",
     "Author": "dragonish",
-    "Version": "1.1.0",
-    "MinWoxVersion": "2.0.4",
+    "Version": "1.3.1",
+    "MinWoxVersion": "2.5.3",
     "Runtime": "python",
     "Description": "i18n:plugin_description",
     "IconUrl": "https://raw.githubusercontent.com/dragonish/Wox.Plugin.Argus/main/images/app.svg",
@@ -4097,22 +4152,52 @@
       "Windows"
     ],
     "DateCreated": "2026-12-14 23:08:36",
-    "DateUpdated": "2026-12-18 05:28:01",
+    "DateUpdated": "2026-12-20 12:00:28",
     "I18n": {
       "en_US": {
-        "plugin_description": "Query the Argus task manager: overview, processes, history, services and startup items"
+        "plugin_description": "Query the Argus task manager: overview, processes, history, services and startup items",
+        "widget_history_name": "Usage History",
+        "widget_overview_name": "System Load",
+        "widget_stats_name": "System Readings",
+        "widget_top_processes_name": "Top Processes"
       },
       "zh_CN": {
-        "plugin_description": "查询 Argus 任务管理器：系统概览、进程、历史记录、服务和启动项"
+        "plugin_description": "查询 Argus 任务管理器：系统概览、进程、历史记录、服务和启动项",
+        "widget_history_name": "使用历史",
+        "widget_overview_name": "系统负载",
+        "widget_stats_name": "系统读数",
+        "widget_top_processes_name": "进程排行"
       }
-    }
+    },
+    "Widgets": [
+      {
+        "Id": "argus-overview",
+        "Name": "i18n:widget_overview_name",
+        "Template": "gauges"
+      },
+      {
+        "Id": "argus-stats",
+        "Name": "i18n:widget_stats_name",
+        "Template": "stats"
+      },
+      {
+        "Id": "argus-top-processes",
+        "Name": "i18n:widget_top_processes_name",
+        "Template": "list"
+      },
+      {
+        "Id": "argus-history",
+        "Name": "i18n:widget_history_name",
+        "Template": "charts"
+      }
+    ]
   },
   {
     "Id": "5879c4fa-8da8-43eb-a64d-418c780b3c52",
     "Name": "Gofer",
     "Author": "dragonish",
-    "Version": "1.0.0",
-    "MinWoxVersion": "2.5.2",
+    "Version": "1.4.0",
+    "MinWoxVersion": "2.5.3",
     "Runtime": "wasm",
     "Description": "i18n:plugin_desc",
     "IconUrl": "https://raw.githubusercontent.com/dragonish/Wox.Plugin.Gofer/main/images/app.svg",
@@ -4128,7 +4213,7 @@
       "Darwin"
     ],
     "DateCreated": "2026-12-15 19:22:10",
-    "DateUpdated": "2026-12-15 19:22:10",
+    "DateUpdated": "2026-12-25 11:42:59",
     "Permissions": {
       "AllowCustomNetwork": true,
       "Capabilities": [
@@ -4140,14 +4225,47 @@
     },
     "I18n": {
       "en_US": {
-        "plugin_desc": "Unread mail, search and new-mail attention items from your Gofer server."
+        "plugin_desc": "Unread mail, search and new-mail attention items from your Gofer server.",
+        "widget_count_desc": "Unread and all mail counts at a glance",
+        "widget_count_name": "Mail count",
+        "widget_summary_desc": "Unread counts across your Gofer accounts",
+        "widget_summary_name": "Unread overview",
+        "widget_unread_desc": "Latest unread messages from your Gofer server",
+        "widget_unread_name": "Unread mail"
       },
       "zh_CN": {
-        "plugin_desc": "查看 Gofer 未读邮件、搜索邮件，新邮件推送到关注事项。"
+        "plugin_desc": "查看 Gofer 未读邮件、搜索邮件，新邮件推送到关注事项。",
+        "widget_count_desc": "同时显示未读数和全部邮件数",
+        "widget_count_name": "邮件计数",
+        "widget_summary_desc": "按账号统计 Gofer 未读邮件数量",
+        "widget_summary_name": "未读概览",
+        "widget_unread_desc": "来自 Gofer 服务器的最近未读邮件",
+        "widget_unread_name": "未读邮件"
       }
-    }
+    },
+    "Widgets": [
+      {
+        "Id": "unread-mail",
+        "Name": "i18n:widget_unread_name",
+        "Description": "i18n:widget_unread_desc",
+        "Template": "list"
+      },
+      {
+        "Id": "unread-summary",
+        "Name": "i18n:widget_summary_name",
+        "Description": "i18n:widget_summary_desc",
+        "Template": "stats"
+      },
+      {
+        "Id": "mail-count",
+        "Name": "i18n:widget_count_name",
+        "Description": "i18n:widget_count_desc",
+        "Template": "stats"
+      }
+    ]
   }
 ]
+
 
 
 
